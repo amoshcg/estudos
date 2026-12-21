@@ -40,6 +40,14 @@ Pick, in this order: exercises with status `revisar`; notes with `Status: revisa
 
 Suggest the next module in guide order (`algorithms/README.md`) that is `não estudado`, unless a math prerequisite in `math/` is still missing.
 
+## Problems from the maratona repo
+
+Every judge problem (USACO Guide, CSES, Codeforces, contests...) is solved and stored in `amoshcg/maratona`, never here. Each note's `## Problemas` section lists the problems of that topic with links to their files there, and must stay in sync:
+
+- When a session produces a problem attempt, save it in maratona following its `CLAUDE.md` (file with header and tags; `UPSOLVE.md` if unsolved), then add the line here: `- [<name>](https://github.com/amoshcg/maratona/blob/main/<path>)`, with ` — **pendente**` at the end while it is unsolved. Remove the `_Nenhum ainda._` placeholder.
+- When a pending problem is solved, remove the ` — **pendente**` mark.
+- The same rule is written in maratona's `CLAUDE.md`, so work started there updates these notes too.
+
 ## Exercises
 
 `EXERCISES.md` has one row per exercise: ID (`E01`, `E02`, ... never renumbered), the exercise (statement or link), topic note, tags and status (`pendente`, `resolvido`, `revisar`). Short exercises can be written inline; problems from judges go to the maratona repo instead (follow its `CLAUDE.md`), with a link here.
