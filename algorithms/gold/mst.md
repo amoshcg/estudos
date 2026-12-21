@@ -1,0 +1,20 @@
+# Minimum Spanning Trees
+
+Fonte: [USACO Guide › Gold › Graphs › Minimum Spanning Trees](https://usaco.guide/gold/mst)
+Status: não estudado
+Última revisão: —
+Tags: 
+
+## Resumo (com as minhas palavras)
+
+_Escrito no fim da sessão, depois que eu explicar o assunto._
+
+## Pontos principais
+
+## Armadilhas
+
+## Implementação
+
+## Problemas
+
+_Nenhum ainda._
