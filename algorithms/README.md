@@ -48,7 +48,7 @@ Um arquivo por módulo do [USACO Guide](https://usaco.guide), na mesma ordem do 
 | [Knapsack DP](gold/knapsack.md) | Dynamic Programming | não estudado |
 | [Paths on Grids](gold/paths-grids.md) | Dynamic Programming | não estudado |
 | [Longest Increasing Subsequence](gold/lis.md) | Dynamic Programming | não estudado |
-| [Bitmask DP](gold/dp-bitmasks.md) | Dynamic Programming | não estudado |
+| [Bitmask DP](gold/dp-bitmasks.md) | Dynamic Programming | estudando |
 | [Range DP](gold/dp-ranges.md) | Dynamic Programming | não estudado |
 | [Digit DP](gold/digit-dp.md) | Dynamic Programming | não estudado |
 | [Shortest Paths with Unweighted Edges](gold/unweighted-shortest-paths.md) | Graphs | não estudado |
