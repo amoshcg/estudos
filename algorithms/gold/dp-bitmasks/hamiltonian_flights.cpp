@@ -1,3 +1,10 @@
+/*
+ * Hamiltonian Flights — CSES 1690
+ * https://cses.fi/problemset/task/1690
+ * Tags: dp, bitmask, graphs
+ *
+ * Status: PENDENTE [U23 no maratona]. Solução feita olhando a resposta; refazer sem olhar.
+ */
 #include <bits/stdc++.h>
 using namespace std;
 

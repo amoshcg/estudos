@@ -24,4 +24,4 @@ _Escrito no fim da sessão, depois que eu explicar o assunto._
 
 ## Problemas
 
-- [Hamiltonian Flights](https://github.com/amoshcg/maratona/blob/main/usaco/gold/dp-bitmasks/hamiltonian_flights.cpp) — **pendente**
+- [Hamiltonian Flights](https://github.com/amoshcg/maratona/blob/main/usaco/gold/dp-bitmasks/hamiltonian_flights.cpp) ([solução feita olhando a resposta](dp-bitmasks/hamiltonian_flights.cpp)) — **pendente**
