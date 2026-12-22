@@ -15,6 +15,10 @@ _Escrito no fim da sessão, depois que eu explicar o assunto._
 
 ## Armadilhas
 
+## Implementação
+
+- Notebook: [xor_properties.txt](../notebook/math/xor_properties.txt)
+
 ## Exercícios
 
 _Ver [EXERCISES.md](../EXERCISES.md) com a tag deste tópico._

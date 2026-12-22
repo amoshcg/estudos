@@ -15,6 +15,9 @@ _Escrito no fim da sessão, depois que eu explicar o assunto._
 
 ## Implementação
 
+- [E01 — gerar subconjuntos](../../exercises/E01_generate_subsets.cpp)
+- [E02 — gerar permutações](../../exercises/E02_generate_permutations.cpp)
+
 ## Problemas
 
 - [Air Cownditioning II](https://github.com/amoshcg/maratona/blob/main/usaco/bronze/complete-rec/air_cownditioning_ii.cpp)

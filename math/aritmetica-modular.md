@@ -15,6 +15,11 @@ _Escrito no fim da sessão, depois que eu explicar o assunto._
 
 ## Armadilhas
 
+## Implementação
+
+- Notebook: [binary_exponentiation.cpp](../notebook/math/binary_exponentiation.cpp)
+- Notebook: [mod_inverse_combinations.cpp](../notebook/math/mod_inverse_combinations.cpp)
+
 ## Exercícios
 
 _Ver [EXERCISES.md](../EXERCISES.md) com a tag deste tópico._

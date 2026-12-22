@@ -15,6 +15,8 @@ _Escrito no fim da sessão, depois que eu explicar o assunto._
 
 ## Implementação
 
+- Notebook: [kahn.cpp](../../notebook/graph/kahn.cpp)
+
 ## Problemas
 
 _Nenhum ainda._

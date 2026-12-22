@@ -17,6 +17,8 @@ _Escrito no fim da sessão, depois que eu explicar o assunto._
 
 ## Implementação
 
+- Notebook: [binary_exponentiation.cpp](../../notebook/math/binary_exponentiation.cpp)
+
 ## Problemas
 
 _Nenhum ainda._

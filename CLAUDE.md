@@ -40,6 +40,13 @@ Pick, in this order: exercises with status `revisar`; notes with `Status: revisa
 
 Suggest the next module in guide order (`algorithms/README.md`) that is `não estudado`, unless a math prerequisite in `math/` is still missing.
 
+## Notebook and implementation exercises
+
+- `notebook/` is the printed contest library (format in `notebook/README.md`; header with Use, Note, Time, Seen). There is no page limit, so completeness matters more than brevity, but keep each file short and contest-ready.
+- When a session produces a reusable implementation, add it to `notebook/` and link it from the topic note's `## Implementação` section (`- Notebook: [file](path)`); also list it in `notebook/README.md`.
+- `Seen:` lists the maratona problems that used the code, as `maratona/<path>`. When a maratona problem uses a notebook algorithm, add it there.
+- Implementation exercises without a judge (e.g. "list all subsets") go to `exercises/E<id>_<name>.cpp`, with a row in `EXERCISES.md` and a link in the topic note's `## Implementação`.
+
 ## Problems from the maratona repo
 
 Every judge problem (USACO Guide, CSES, Codeforces, contests...) is solved and stored in `amoshcg/maratona`, never here. Each note's `## Problemas` section lists the problems of that topic with links to their files there, and must stay in sync:

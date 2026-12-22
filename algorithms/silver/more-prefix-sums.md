@@ -15,6 +15,8 @@ _Escrito no fim da sessão, depois que eu explicar o assunto._
 
 ## Implementação
 
+- Notebook: [kadane.cpp](../../notebook/misc/kadane.cpp)
+
 ## Problemas
 
 - [Maximum Subarray Sum](https://github.com/amoshcg/maratona/blob/main/usaco/silver/more-prefix-sums/max_subarray_sum.cpp)

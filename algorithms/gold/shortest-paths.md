@@ -15,6 +15,8 @@ _Escrito no fim da sessão, depois que eu explicar o assunto._
 
 ## Implementação
 
+- Notebook: [dijkstra.cpp](../../notebook/graph/dijkstra.cpp)
+
 ## Problemas
 
 _Nenhum ainda._

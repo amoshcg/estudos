@@ -8,6 +8,8 @@ Notas de estudo para a maratona de programação: teoria de algoritmos (por tóp
 |---|---|
 | [`algorithms/`](algorithms/README.md) | Uma nota por módulo do USACO Guide, em `algorithms/<divisão>/<módulo>.md` (o nome é o ID do módulo na URL) |
 | [`math/`](math/README.md) | Uma nota por tópico de matemática |
+| [`notebook/`](notebook/README.md) | Biblioteca de algoritmos para imprimir e levar para a prova; cada arquivo se documenta no cabeçalho |
+| `exercises/` | Código dos exercícios de implementação sem juiz (`E01_...cpp`), listados no `EXERCISES.md` |
 | [`EXERCISES.md`](EXERCISES.md) | Exercícios de estudo com ID (`E01`, `E02`, ...), tags e status |
 | [`LOG.md`](LOG.md) | Uma linha por sessão de estudo |
 | [`CLAUDE.md`](CLAUDE.md) | Como o Claude conduz as sessões |

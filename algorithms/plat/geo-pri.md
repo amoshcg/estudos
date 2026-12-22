@@ -17,6 +17,8 @@ _Escrito no fim da sessão, depois que eu explicar o assunto._
 
 ## Implementação
 
+- Notebook: [definitions.cpp](../../notebook/geometry/definitions.cpp)
+
 ## Problemas
 
 _Nenhum ainda._

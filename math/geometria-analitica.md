@@ -15,6 +15,10 @@ _Escrito no fim da sessão, depois que eu explicar o assunto._
 
 ## Armadilhas
 
+## Implementação
+
+- Notebook: [definitions.cpp](../notebook/geometry/definitions.cpp)
+
 ## Exercícios
 
 _Ver [EXERCISES.md](../EXERCISES.md) com a tag deste tópico._

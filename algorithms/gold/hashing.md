@@ -15,6 +15,8 @@ _Escrito no fim da sessão, depois que eu explicar o assunto._
 
 ## Implementação
 
+- Notebook: [hashing.cpp](../../notebook/strings/hashing.cpp)
+
 ## Problemas
 
 - [Finding Periods](https://github.com/amoshcg/maratona/blob/main/usaco/gold/hashing/finding_periods.cpp) — **pendente**

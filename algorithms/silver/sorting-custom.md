@@ -15,6 +15,8 @@ _Escrito no fim da sessão, depois que eu explicar o assunto._
 
 ## Implementação
 
+- Notebook: [coordinate_compression.cpp](../../notebook/misc/coordinate_compression.cpp)
+
 ## Problemas
 
 _Nenhum ainda._

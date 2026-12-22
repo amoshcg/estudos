@@ -17,6 +17,8 @@ _Escrito no fim da sessão, depois que eu explicar o assunto._
 
 ## Implementação
 
+- Notebook: [matrix_exponentiation.cpp](../../notebook/math/matrix_exponentiation.cpp)
+
 ## Problemas
 
 _Nenhum ainda._

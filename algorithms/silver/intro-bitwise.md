@@ -17,6 +17,8 @@ _Escrito no fim da sessão, depois que eu explicar o assunto._
 
 ## Implementação
 
+- Notebook: [xor_properties.txt](../../notebook/math/xor_properties.txt)
+
 ## Problemas
 
 _Nenhum ainda._

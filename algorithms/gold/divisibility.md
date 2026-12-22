@@ -17,6 +17,8 @@ _Escrito no fim da sessão, depois que eu explicar o assunto._
 
 ## Implementação
 
+- Notebook: [factorization.cpp](../../notebook/math/factorization.cpp)
+
 ## Problemas
 
 _Nenhum ainda._

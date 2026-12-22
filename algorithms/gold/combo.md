@@ -17,6 +17,8 @@ _Escrito no fim da sessão, depois que eu explicar o assunto._
 
 ## Implementação
 
+- Notebook: [mod_inverse_combinations.cpp](../../notebook/math/mod_inverse_combinations.cpp)
+
 ## Problemas
 
 _Nenhum ainda._
