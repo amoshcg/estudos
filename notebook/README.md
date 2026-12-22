@@ -30,3 +30,5 @@ Keep the code short and contest-ready: no I/O templates or `main` (or a tiny `ma
 | `misc/` | `kadane.cpp`, `coordinate_compression.cpp` |
 
 `pitfalls.txt` (in this folder) lists common bugs: binary search bounds, lazy propagation, floating point.
+
+`operator_precedence.txt` (in this folder) is the C++ operator precedence table, with the common bitmask mistakes.

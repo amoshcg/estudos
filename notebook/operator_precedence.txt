@@ -1,0 +1,46 @@
+Precedência de operadores em C++
+
+Do que liga mais forte (feito primeiro) para o que liga mais fraco (feito por último).
+Na mesma linha, a precedência é igual e vale a associatividade.
+
+ 1  ::                                    esquerda -> direita
+ 2  a++  a--  f()  v[i]  .  ->            esquerda -> direita
+ 3  ++a  --a  !  ~  -a  +a  *p  &a  (T)a  sizeof
+                                          direita -> esquerda
+ 4  .*  ->*                               esquerda -> direita
+ 5  *  /  %                               esquerda -> direita
+ 6  +  -                                  esquerda -> direita
+ 7  <<  >>                                esquerda -> direita
+ 8  <=>                                   esquerda -> direita
+ 9  <  <=  >  >=                          esquerda -> direita
+10  ==  !=                                esquerda -> direita
+11  &   (AND bit a bit)                   esquerda -> direita
+12  ^   (XOR)                             esquerda -> direita
+13  |   (OR bit a bit)                    esquerda -> direita
+14  &&                                    esquerda -> direita
+15  ||                                    esquerda -> direita
+16  ?:  =  +=  -=  *=  /=  %=  <<=  >>=  &=  ^=  |=
+                                          direita -> esquerda
+17  ,                                     esquerda -> direita
+
+Para lembrar: aritmética > shift > comparação > bit a bit (& ^ |) > lógico (&& ||) > atribuição.
+
+Armadilhas com bitmask
+
+Escrevi                      O C++ lê                       O certo
+mask & (1 << i) == 0         mask & ((1 << i) == 0)         (mask & (1 << i)) == 0
+mask & 1 == 0                mask & (1 == 0)                (mask & 1) == 0
+a ^ b == c                   a ^ (b == c)                   (a ^ b) == c
+1 << n - 1                   1 << (n - 1)                   (1 << n) - 1   (todos os n bits)
+mask - 1 << i                (mask - 1) << i                mask - (1 << i)
+!mask & (1 << i)             (!mask) & (1 << i)             !(mask & (1 << i))
+cout << a & b                (cout << a) & b                cout << (a & b)
+
+Funciona sem parênteses
+
+mask & 1 << i                é mask & (1 << i)
+mask < 1 << n                é mask < (1 << n)
+mask >> i & 1                é (mask >> i) & 1
+
+Regra prática: usou & ^ | junto com comparação, + ou -, coloque parênteses.
+Compilar com -Wall avisa de quase todos esses casos (-Wparentheses).
